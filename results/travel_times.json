@@ -1,0 +1,1052 @@
+[
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 150.93,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.00292
+ },
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.3,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003336
+ },
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.82,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003282
+ },
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 151.08,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.002556
+ },
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.57,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.002862
+ },
+ {
+  "network": "newyork",
+  "target": "local",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.32,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0030459999999999997
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 147.54,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0032140000000000003
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 148.09,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003766
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 147.0,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003512
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 158.45,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.00304
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 152.85,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003186
+ },
+ {
+  "network": "newyork",
+  "target": "local_96",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.17,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.002238
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 148.94,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.002966
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 152.17,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0027679999999999996
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 150.12,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.00309
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 151.24,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0038399999999999997
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 161.15,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0036
+ },
+ {
+  "network": "newyork",
+  "target": "coupled_head",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.32,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003094
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 146.55,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.0032140000000000003
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 146.94,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003766
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 147.12,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003512
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 162.08,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.00304
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 149.7,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.003186
+ },
+ {
+  "network": "newyork",
+  "target": "decoupled_head",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 147.46,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.002238
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 167.75,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.013138
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 154.13,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.012412000000000001
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 158.03,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.014715999999999998
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 161.46,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.014171999999999999
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 150.29,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.012825999999999999
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_value_sum",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 147.96,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.014598
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 187.88,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.245954
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 196.27,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.24666200000000002
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 184.86,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.23187800000000003
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 184.86,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.239092
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 234.59,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.284886
+ },
+ {
+  "network": "newyork",
+  "target": "network_value_sum",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 189.4,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.388348
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 1,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 618.57,
+  "vehicles_entered": 2673,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.094802
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 2,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 205.25,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.080248
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 3,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 710.53,
+  "vehicles_entered": 2720,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.071664
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 4,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 542.1,
+  "vehicles_entered": 2682,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.111084
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 5,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 225.14,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.132214
+ },
+ {
+  "network": "newyork",
+  "target": "neighborhood_reward",
+  "seed": 6,
+  "demand": "anon_16_3_newyork_real.json",
+  "travel_time": 357.82,
+  "vehicles_entered": 2824,
+  "vehicles_scheduled": 2824,
+  "final_training_loss": 0.10429200000000001
+ },
+ {
+  "network": "jinan",
+  "target": "local",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 247.31,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.021792
+ },
+ {
+  "network": "jinan",
+  "target": "local",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 246.41,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.021065999999999998
+ },
+ {
+  "network": "jinan",
+  "target": "local",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 249.41,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.022504
+ },
+ {
+  "network": "jinan",
+  "target": "local_96",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 250.68,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.019333999999999997
+ },
+ {
+  "network": "jinan",
+  "target": "local_96",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 248.16,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.023722
+ },
+ {
+  "network": "jinan",
+  "target": "local_96",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 250.26,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.020645999999999998
+ },
+ {
+  "network": "jinan",
+  "target": "coupled_head",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 250.36,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.021668
+ },
+ {
+  "network": "jinan",
+  "target": "coupled_head",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 251.72,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.023694
+ },
+ {
+  "network": "jinan",
+  "target": "coupled_head",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 249.86,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.020273999999999997
+ },
+ {
+  "network": "jinan",
+  "target": "decoupled_head",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 251.34,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.019333999999999997
+ },
+ {
+  "network": "jinan",
+  "target": "decoupled_head",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 248.46,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.023722
+ },
+ {
+  "network": "jinan",
+  "target": "decoupled_head",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 251.01,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.020645999999999998
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_value_sum",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 257.82,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.077086
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_value_sum",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 252.01,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.088684
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_value_sum",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 249.28,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.117394
+ },
+ {
+  "network": "jinan",
+  "target": "network_value_sum",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 257.73,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.272188
+ },
+ {
+  "network": "jinan",
+  "target": "network_value_sum",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 254.43,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.33781
+ },
+ {
+  "network": "jinan",
+  "target": "network_value_sum",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 264.31,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.315974
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_reward",
+  "seed": 1,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 293.15,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.8214219999999999
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_reward",
+  "seed": 2,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 319.88,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 1.0045480000000002
+ },
+ {
+  "network": "jinan",
+  "target": "neighborhood_reward",
+  "seed": 3,
+  "demand": "anon_3_4_jinan_real.json",
+  "travel_time": 324.1,
+  "vehicles_entered": 6295,
+  "vehicles_scheduled": 6295,
+  "final_training_loss": 0.93509
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 267.13,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.006071999999999999
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 430.68,
+  "vehicles_entered": 6298,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.006071999999999999
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 276.56,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.004494
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 479.9,
+  "vehicles_entered": 6518,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.004494
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 266.34,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.006678000000000001
+ },
+ {
+  "network": "hangzhou",
+  "target": "local",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 407.23,
+  "vehicles_entered": 6476,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.006678000000000001
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 272.87,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.007238
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 416.5,
+  "vehicles_entered": 6537,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.007238
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 266.74,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.007134
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 410.68,
+  "vehicles_entered": 6401,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.007134
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 284.54,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "local_96",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 459.9,
+  "vehicles_entered": 6463,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 266.92,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.005324000000000001
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 531.31,
+  "vehicles_entered": 6417,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.005324000000000001
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 268.99,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 475.71,
+  "vehicles_entered": 5961,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 266.01,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.0052499999999999995
+ },
+ {
+  "network": "hangzhou",
+  "target": "coupled_head",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 514.31,
+  "vehicles_entered": 6354,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.0052499999999999995
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 274.75,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.007238
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 419.64,
+  "vehicles_entered": 6537,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.007238
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 266.81,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.007134
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 400.8,
+  "vehicles_entered": 6431,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.007134
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 278.37,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "decoupled_head",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 455.46,
+  "vehicles_entered": 6476,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.005918
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 268.09,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.019454
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 425.92,
+  "vehicles_entered": 6476,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.019454
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 270.51,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.021568
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 482.26,
+  "vehicles_entered": 6410,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.021568
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 273.16,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.019607999999999997
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_value_sum",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 463.6,
+  "vehicles_entered": 6510,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.019607999999999997
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 286.5,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.087736
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 551.95,
+  "vehicles_entered": 6153,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.087736
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 273.8,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.133724
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 550.92,
+  "vehicles_entered": 6385,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.133724
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 284.26,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.12200199999999999
+ },
+ {
+  "network": "hangzhou",
+  "target": "network_value_sum",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 503.33,
+  "vehicles_entered": 6339,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.12200199999999999
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 302.96,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.134306
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 1,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 504.3,
+  "vehicles_entered": 6349,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.134306
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 356.93,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.100092
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 2,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 587.03,
+  "vehicles_entered": 6457,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.100092
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real.json",
+  "travel_time": 316.78,
+  "vehicles_entered": 2983,
+  "vehicles_scheduled": 2983,
+  "final_training_loss": 0.09983600000000001
+ },
+ {
+  "network": "hangzhou",
+  "target": "neighborhood_reward",
+  "seed": 3,
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "travel_time": 439.03,
+  "vehicles_entered": 6107,
+  "vehicles_scheduled": 6538,
+  "final_training_loss": 0.09983600000000001
+ }
+]

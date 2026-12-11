@@ -1,0 +1,608 @@
+[
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "local",
+  "travel_times": [
+   150.93,
+   149.3,
+   149.82,
+   151.08,
+   149.57,
+   149.32
+  ],
+  "mean": 150.00333333333333,
+  "standard_deviation": 0.8001166581609678,
+  "final_training_loss": [
+   0.00292,
+   0.003336,
+   0.003282,
+   0.002556,
+   0.002862,
+   0.0030459999999999997
+  ]
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "local_96",
+  "travel_times": [
+   147.54,
+   148.09,
+   147.0,
+   158.45,
+   152.85,
+   149.17
+  ],
+  "mean": 150.51666666666665,
+  "standard_deviation": 4.411619506107325,
+  "final_training_loss": [
+   0.0032140000000000003,
+   0.003766,
+   0.003512,
+   0.00304,
+   0.003186,
+   0.002238
+  ],
+  "difference_percent": 0.3422146174529374,
+  "difference_in_standard_errors": 0.2804460088594898
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "coupled_head",
+  "travel_times": [
+   148.94,
+   152.17,
+   150.12,
+   151.24,
+   161.15,
+   149.32
+  ],
+  "mean": 152.15666666666667,
+  "standard_deviation": 4.566445736748296,
+  "final_training_loss": [
+   0.002966,
+   0.0027679999999999996,
+   0.00309,
+   0.0038399999999999997,
+   0.0036,
+   0.003094
+  ],
+  "difference_percent": 1.43552365502989,
+  "difference_in_standard_errors": 1.137738031753134,
+  "paired_difference_to_local_96": {
+   "mean": 1.6400000000000052,
+   "standard_error": 2.106338054539202,
+   "seeds_below": 1
+  }
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "decoupled_head",
+  "travel_times": [
+   146.55,
+   146.94,
+   147.12,
+   162.08,
+   149.7,
+   147.46
+  ],
+  "mean": 149.97500000000002,
+  "standard_deviation": 6.033651464909125,
+  "final_training_loss": [
+   0.0032140000000000003,
+   0.003766,
+   0.003512,
+   0.00304,
+   0.003186,
+   0.002238
+  ],
+  "difference_percent": -0.01888846914511293,
+  "difference_in_standard_errors": -0.011402699925174993,
+  "paired_difference_to_local_96": {
+   "mean": -0.5416666666666572,
+   "standard_error": 0.9412772055976837,
+   "seeds_below": 4
+  }
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "neighborhood_value_sum",
+  "travel_times": [
+   167.75,
+   154.13,
+   158.03,
+   161.46,
+   150.29,
+   147.96
+  ],
+  "mean": 156.60333333333332,
+  "standard_deviation": 7.3559980061625,
+  "final_training_loss": [
+   0.013138,
+   0.012412000000000001,
+   0.014715999999999998,
+   0.014171999999999999,
+   0.012825999999999999,
+   0.014598
+  ],
+  "difference_percent": 4.39990222439501,
+  "difference_in_standard_errors": 2.1848617212358867
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "network_value_sum",
+  "travel_times": [
+   187.88,
+   196.27,
+   184.86,
+   184.86,
+   234.59,
+   189.4
+  ],
+  "mean": 196.31000000000003,
+  "standard_deviation": 19.21654495480392,
+  "final_training_loss": [
+   0.245954,
+   0.24666200000000002,
+   0.23187800000000003,
+   0.239092,
+   0.284886,
+   0.388348
+  ],
+  "difference_percent": 30.870425101664427,
+  "difference_in_standard_errors": 5.897496776766965
+ },
+ {
+  "network": "newyork",
+  "demand": "anon_16_3_newyork_real.json",
+  "target": "neighborhood_reward",
+  "travel_times": [
+   618.57,
+   205.25,
+   710.53,
+   542.1,
+   225.14,
+   357.82
+  ],
+  "mean": 443.23499999999996,
+  "standard_deviation": 211.40542989715286,
+  "final_training_loss": [
+   0.094802,
+   0.080248,
+   0.071664,
+   0.111084,
+   0.132214,
+   0.10429200000000001
+  ],
+  "difference_percent": 195.4834337014733,
+  "difference_in_standard_errors": 3.397560865914833
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "local",
+  "travel_times": [
+   247.31,
+   246.41,
+   249.41
+  ],
+  "mean": 247.71,
+  "standard_deviation": 1.5394804318340645,
+  "final_training_loss": [
+   0.021792,
+   0.021065999999999998,
+   0.022504
+  ]
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "local_96",
+  "travel_times": [
+   250.68,
+   248.16,
+   250.26
+  ],
+  "mean": 249.70000000000002,
+  "standard_deviation": 1.3501111065390163,
+  "final_training_loss": [
+   0.019333999999999997,
+   0.023722,
+   0.020645999999999998
+  ],
+  "difference_percent": 0.8033587662993052,
+  "difference_in_standard_errors": 1.6833004147225015
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "coupled_head",
+  "travel_times": [
+   250.36,
+   251.72,
+   249.86
+  ],
+  "mean": 250.64666666666668,
+  "standard_deviation": 0.9625660150521197,
+  "final_training_loss": [
+   0.021668,
+   0.023694,
+   0.020273999999999997
+  ],
+  "difference_percent": 1.1855260856108625,
+  "difference_in_standard_errors": 2.801473671524332,
+  "paired_difference_to_local_96": {
+   "mean": 0.9466666666666773,
+   "standard_error": 1.3068707323645672,
+   "seeds_below": 2
+  }
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "decoupled_head",
+  "travel_times": [
+   251.34,
+   248.46,
+   251.01
+  ],
+  "mean": 250.26999999999998,
+  "standard_deviation": 1.5761662348876728,
+  "final_training_loss": [
+   0.019333999999999997,
+   0.023722,
+   0.020645999999999998
+  ],
+  "difference_percent": 1.0334665536312517,
+  "difference_in_standard_errors": 2.012506475166918,
+  "paired_difference_to_local_96": {
+   "mean": 0.5700000000000026,
+   "standard_error": 0.13747727084867112,
+   "seeds_below": 0
+  }
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "neighborhood_value_sum",
+  "travel_times": [
+   257.82,
+   252.01,
+   249.28
+  ],
+  "mean": 253.03666666666666,
+  "standard_deviation": 4.361586102937016,
+  "final_training_loss": [
+   0.077086,
+   0.088684,
+   0.117394
+  ],
+  "difference_percent": 2.1503640009150433,
+  "difference_in_standard_errors": 1.994692265030492
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "network_value_sum",
+  "travel_times": [
+   257.73,
+   254.43,
+   264.31
+  ],
+  "mean": 258.8233333333333,
+  "standard_deviation": 5.029923790012458,
+  "final_training_loss": [
+   0.272188,
+   0.33781,
+   0.315974
+  ],
+  "difference_percent": 4.486429023185708,
+  "difference_in_standard_errors": 3.6593111771877456
+ },
+ {
+  "network": "jinan",
+  "demand": "anon_3_4_jinan_real.json",
+  "target": "neighborhood_reward",
+  "travel_times": [
+   293.15,
+   319.88,
+   324.1
+  ],
+  "mean": 312.37666666666667,
+  "standard_deviation": 16.783939744092685,
+  "final_training_loss": [
+   0.8214219999999999,
+   1.0045480000000002,
+   0.93509
+  ],
+  "difference_percent": 26.105795755789696,
+  "difference_in_standard_errors": 6.6455041386245925
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "local",
+  "travel_times": [
+   267.13,
+   276.56,
+   266.34
+  ],
+  "mean": 270.01,
+  "standard_deviation": 5.686202599274855,
+  "final_training_loss": [
+   0.006071999999999999,
+   0.004494,
+   0.006678000000000001
+  ]
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "local_96",
+  "travel_times": [
+   272.87,
+   266.74,
+   284.54
+  ],
+  "mean": 274.7166666666667,
+  "standard_deviation": 9.042545732996514,
+  "final_training_loss": [
+   0.007238,
+   0.007134,
+   0.005918
+  ],
+  "difference_percent": 1.7431453156056096,
+  "difference_in_standard_errors": 0.763185713807706
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "coupled_head",
+  "travel_times": [
+   266.92,
+   268.99,
+   266.01
+  ],
+  "mean": 267.3066666666667,
+  "standard_deviation": 1.5271651296874724,
+  "final_training_loss": [
+   0.005324000000000001,
+   0.005918,
+   0.0052499999999999995
+  ],
+  "difference_percent": -1.00119748651284,
+  "difference_in_standard_errors": -0.7952685158489141,
+  "paired_difference_to_local_96": {
+   "mean": -7.410000000000006,
+   "standard_error": 6.042924236934752,
+   "seeds_below": 2
+  }
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "decoupled_head",
+  "travel_times": [
+   274.75,
+   266.81,
+   278.37
+  ],
+  "mean": 273.31,
+  "standard_deviation": 5.9130026213422235,
+  "final_training_loss": [
+   0.007238,
+   0.007134,
+   0.005918
+  ],
+  "difference_percent": 1.2221769564090261,
+  "difference_in_standard_errors": 0.6967521674178598,
+  "paired_difference_to_local_96": {
+   "mean": -1.4066666666666758,
+   "standard_error": 2.4383077009361354,
+   "seeds_below": 1
+  }
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "neighborhood_value_sum",
+  "travel_times": [
+   268.09,
+   270.51,
+   273.16
+  ],
+  "mean": 270.58666666666664,
+  "standard_deviation": 2.5358693446890084,
+  "final_training_loss": [
+   0.019454,
+   0.021568,
+   0.019607999999999997
+  ],
+  "difference_percent": 0.21357233682702634,
+  "difference_in_standard_errors": 0.16042564626569722
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "network_value_sum",
+  "travel_times": [
+   286.5,
+   273.8,
+   284.26
+  ],
+  "mean": 281.52,
+  "standard_deviation": 6.778878963368492,
+  "final_training_loss": [
+   0.087736,
+   0.133724,
+   0.12200199999999999
+  ],
+  "difference_percent": 4.2628050812932825,
+  "difference_in_standard_errors": 2.2531682449421986
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real.json",
+  "target": "neighborhood_reward",
+  "travel_times": [
+   302.96,
+   356.93,
+   316.78
+  ],
+  "mean": 325.5566666666667,
+  "standard_deviation": 28.03502511740152,
+  "final_training_loss": [
+   0.134306,
+   0.100092,
+   0.09983600000000001
+  ],
+  "difference_percent": 20.572077577373683,
+  "difference_in_standard_errors": 3.3632839848420963
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "local",
+  "travel_times": [
+   430.68,
+   479.9,
+   407.23
+  ],
+  "mean": 439.27,
+  "standard_deviation": 37.08872200548299,
+  "final_training_loss": [
+   0.006071999999999999,
+   0.004494,
+   0.006678000000000001
+  ]
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "local_96",
+  "travel_times": [
+   416.5,
+   410.68,
+   459.9
+  ],
+  "mean": 429.02666666666664,
+  "standard_deviation": 26.89498342318382,
+  "final_training_loss": [
+   0.007238,
+   0.007134,
+   0.005918
+  ],
+  "difference_percent": -2.33189913568724,
+  "difference_in_standard_errors": -0.38726180857067305
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "coupled_head",
+  "travel_times": [
+   531.31,
+   475.71,
+   514.31
+  ],
+  "mean": 507.10999999999996,
+  "standard_deviation": 28.49070023709489,
+  "final_training_loss": [
+   0.005324000000000001,
+   0.005918,
+   0.0052499999999999995
+  ],
+  "difference_percent": 15.443804493819286,
+  "difference_in_standard_errors": 2.512424126819452,
+  "paired_difference_to_local_96": {
+   "mean": 78.0833333333333,
+   "standard_error": 18.617484016673973,
+   "seeds_below": 0
+  }
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "decoupled_head",
+  "travel_times": [
+   419.64,
+   400.8,
+   455.46
+  ],
+  "mean": 425.3,
+  "standard_deviation": 27.766087228848054,
+  "final_training_loss": [
+   0.007238,
+   0.007134,
+   0.005918
+  ],
+  "difference_percent": -3.1802763676098915,
+  "difference_in_standard_errors": -0.522262283711104,
+  "paired_difference_to_local_96": {
+   "mean": -3.726666666666669,
+   "standard_error": 3.7754352214163434,
+   "seeds_below": 2
+  }
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "neighborhood_value_sum",
+  "travel_times": [
+   425.92,
+   482.26,
+   463.6
+  ],
+  "mean": 457.26000000000005,
+  "standard_deviation": 28.70009756080978,
+  "final_training_loss": [
+   0.019454,
+   0.021568,
+   0.019607999999999997
+  ],
+  "difference_percent": 4.095431056070313,
+  "difference_in_standard_errors": 0.6644351879359248
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "network_value_sum",
+  "travel_times": [
+   551.95,
+   550.92,
+   503.33
+  ],
+  "mean": 535.4,
+  "standard_deviation": 27.778209085540425,
+  "final_training_loss": [
+   0.087736,
+   0.133724,
+   0.12200199999999999
+  ],
+  "difference_percent": 21.884034876044346,
+  "difference_in_standard_errors": 3.593214122580649
+ },
+ {
+  "network": "hangzhou",
+  "demand": "anon_4_4_hangzhou_real_5734.json",
+  "target": "neighborhood_reward",
+  "travel_times": [
+   504.3,
+   587.03,
+   439.03
+  ],
+  "mean": 510.11999999999995,
+  "standard_deviation": 74.17145205535618,
+  "final_training_loss": [
+   0.134306,
+   0.100092,
+   0.09983600000000001
+  ],
+  "difference_percent": 16.12903225806451,
+  "difference_in_standard_errors": 1.4797954139904375
+ }
+]
